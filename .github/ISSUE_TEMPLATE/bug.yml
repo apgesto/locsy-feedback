@@ -30,16 +30,13 @@ body:
       placeholder: "0.2.0"
     validations:
       required: true
-  - type: dropdown
+  # A text field, not a dropdown: GitHub leaves a dropdown empty when the app opens the form with ?platform=…
+  - type: input
     id: platform
     attributes:
       label: Platform
-      options:
-        - Linux — Flatpak
-        - Linux — AppImage
-        - Linux — .deb
-        - Linux — .rpm
-        - Windows
+      description: Windows, or Linux with the package you installed (Flatpak, AppImage, .deb, .rpm).
+      placeholder: "Linux — Flatpak"
     validations:
       required: true
   - type: input
